@@ -1,7 +1,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&section=header&animation=fadeIn&fontAlignY=45"/>
 
 <div align="center">
-   <h1>Hey, i'm Kiyomi, a brazilian Software/Robotics engineer</h1>
+   <h1>Hey, i'm Kiyomi, a computer engineer (Looking to be a robotics engineer in the future)</h1>
 </div>
 
 `Software/Robotics Engineer`
